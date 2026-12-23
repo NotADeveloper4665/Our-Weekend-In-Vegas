@@ -1,6 +1,6 @@
 # Our Weekend In Vegas
 
-[Download Fortuna.apk for Android (v1.1.0)](https://github.com/NotADeveloper4665/Our-Weekend-In-Vegas/releases/download/v1.1.0/Fortuna.apk)
+[Download Fortuna.apk for Android (v1.1.0)](https://github.com/NotADeveloper4665/Our-Weekend-In-Vegas/raw/refs/tags/v1.1.0/Fortuna.apk)
 
 Explore Villa Fortuna, play blackjack or slots, and join friends at the roulette tables. Each weekend starts with $2,500 in fictional chips. No purchases or cash payouts.
 
